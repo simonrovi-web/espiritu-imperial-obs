@@ -13,6 +13,11 @@ Gráficos en vivo para OBS de la premiación "Espíritu Imperial", que destaca a
 | `Transiciones/` | Las 4 transiciones (Telón, Destello, Franjas, Marco) en video con transparencia y sonido: 4 s (corte 2000 ms) y **Corta** de 2 s (corte 1000 ms), en 1080p y `720p/`. |
 | `Logos/` | Logo blanco de imperial.cl (300 px). Reemplázalo por el oficial en alta cuando lo tengas. |
 
+
+## La palabra "Imperial"
+
+Donde un gráfico dice "Imperial" se muestran las letras del logo (la E de tres barras rojas), no una tipografía: en las pantallas, overlays, mensajes que escribas en el control, transiciones y el panel de muestra. Funciona también con lo que escribas en vivo, por ejemplo "Felicitaciones a los destacados de Espíritu Imperial". Las letras se usan en blanco sobre fondos oscuros y en azul sobre fondos claros. `imperial.cl` y `#EspírituImperial` quedan como texto. Las letras vectorizadas están en `Logos/Imperial_letras_logo_blanco.svg` y `Logos/Imperial_letras_logo_azul.svg`.
+
 ## Puesta en marcha (una vez, en el PC de OBS)
 
 1. Descomprime el kit en una carpeta fija, por ejemplo Documentos.
